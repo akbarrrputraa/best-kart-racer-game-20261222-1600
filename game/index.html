@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turbo Tumble GP — a canyon kart racer</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="960" height="540" aria-label="Turbo Tumble GP kart racing game"></canvas>
+  <div id="toolbar">
+    <button id="btn-start" type="button">Start race</button>
+    <button id="btn-item" type="button">Use item (Space)</button>
+    <button id="btn-pause" type="button">Pause (P)</button>
+    <button id="btn-mute" type="button">Sound (M)</button>
+    <button id="btn-restart" type="button">Restart (R)</button>
+  </div>
+  <p id="help">
+    Drive: <b>W A S D</b> / arrow keys &nbsp;·&nbsp; Drift: hold <b>Shift</b> while steering, release for mini-turbo
+    &nbsp;·&nbsp; Item: <b>Space</b> or click &nbsp;·&nbsp; Mouse: hold and move to steer &nbsp;·&nbsp; Pause <b>P</b>
+  </p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

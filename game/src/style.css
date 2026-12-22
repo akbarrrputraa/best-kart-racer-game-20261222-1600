@@ -1,0 +1,51 @@
+/* Turbo Tumble GP page shell: dark canyon backdrop, centred 16:9 stage. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  background: radial-gradient(1200px 600px at 50% -10%, #4a235a 0%, #241033 55%, #12081f 100%);
+  color: #ffe9d6;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#stage { width: min(98vw, 1060px); padding: 10px 0 14px; }
+#game {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  border: 3px solid #ffb347;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55), 0 0 0 6px rgba(255, 179, 71, 0.12);
+  background: #2b1055;
+  cursor: pointer;
+}
+#toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 10px;
+}
+#toolbar button {
+  font: inherit;
+  font-weight: 700;
+  font-size: 14px;
+  color: #2b1055;
+  background: linear-gradient(#ffd98a, #ffb347);
+  border: 0;
+  border-radius: 999px;
+  padding: 7px 16px;
+  cursor: pointer;
+  box-shadow: 0 3px 0 #b96a1e;
+}
+#toolbar button:hover { filter: brightness(1.07); }
+#toolbar button:active { transform: translateY(2px); box-shadow: 0 1px 0 #b96a1e; }
+#help { text-align: center; font-size: 13.5px; line-height: 1.5; margin: 9px 6px 0; color: #f3cf9f; }
+#help b { color: #fff3df; }
+/* Screenshot staging (?shot=…): canvas alone at exactly 960×540. */
+body.shot { align-items: flex-start; background: #12081f; }
+body.shot #stage { width: 100vw; padding: 0; }
+body.shot #game { border: 0; border-radius: 0; box-shadow: none; width: 100vw; height: 100vh; }
+body.shot #toolbar, body.shot #help { display: none; }
